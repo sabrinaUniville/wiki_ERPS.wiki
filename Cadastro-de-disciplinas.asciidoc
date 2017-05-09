@@ -1,0 +1,38 @@
+### NOME
+Cadastro de disciplinas
+
+### DESCRIÇÃO
+Efetuar cadastro de disciplinas no sistema
+
+### ATORES
+1. Secretaria
+
+### PRÉ-CONDIÇÕES
+
+### FLUXO PRINCIPAL
+1. Usuário acessa a tela de cadastro de disciplinas
+2. O sistema mostra as disciplinas cadastradas
+3. O usuário seleciona a opção incluir nova disciplina
+4. O sistema exibe a tela de cadastro de disciplinas com os seguintes campos (nome, turno, curso, ano, grade do ano, professor)
+5. O usuário preenche os campos e confirma a inscrição no botão de salvar
+6. O sistema valida as informações enviadas de acordo com as regras: RN1, RN2 e RN3
+7. O sistema envia a mensagem de sucesso (Disciplina cadastrada com sucesso) ou fracasso (As informações preenchidas não são válidas, tente novamente)
+
+### ESTRUTURA DE DADOS
+** TURMA **
+1. Nome
+2. Turno
+3. Curso
+4. Ano
+5. Grade do ano
+6. Professor
+
+### REGRAS DE NEGÓCIO
+***(RN1)*** Validar o nome da disciplina
+- O sistema não deve permitir o cadastro de disciplina com nomes iguais
+
+***(RN2)*** Validar a duplicidade de disciplina
+- O sistema deve permitir o cadastro de uma única disciplina por ano
+
+***(RN3)*** Validar as matérias de acordo com o ano do curso da turma
+- O sistema deve permitir o cadastro de disciplinas de acordo com o curso e ano deste, com base nas normativas do MEC.
