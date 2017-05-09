@@ -1,6 +1,6 @@
-### Sistema acadêmico
+## Sistema acadêmico
 
-## Cadastros
+### Cadastros
 Cadastro de alunos
 
 Cadastro de disciplinas
