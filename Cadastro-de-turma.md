@@ -8,8 +8,6 @@ Efetuar cadastro de turmas no sistema
 1. Secretaria
 
 ### PRÉ-CONDIÇÕES
-1. Cadastrar curso
-2. Cadastrar disciplina
 
 ### FLUXO PRINCIPAL
 1. Usuário acessa a tela de cadastro de turmas
