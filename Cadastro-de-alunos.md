@@ -23,7 +23,7 @@ Efetuar cadastro de alunos no sistema
 3. O usuário seleciona a opção incluir aluno
 4. O sistema exibe a tela de cadastro de alunos com os seguintes campos (nome, idade, sexo, nome do responsável, endereço, histórico escolar, curso e turno)
 5. O usuário preenche os campos e confirma a inscrição no botão de salvar
-6. O sistema valida as informações enviadas de acordo com as regras: RN1 e RN2
+6. O sistema valida as informações enviadas de acordo com as regras: RN1, RN2 e RN3
 7. O sistema envia a mensagem de sucesso (Aluno cadastrado com sucesso) ou fracasso (As informações preenchidas não são válidas, tente novamente)
 
 ### ESTRUTURA DE DADOS
