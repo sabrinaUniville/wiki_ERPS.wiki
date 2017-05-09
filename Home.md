@@ -1,1 +1,8 @@
-[Template casos de uso](https://github.com/sabrinaUniville/wiki_ERPS/wiki/Modelo-de-casos-de-uso)
+Sistema acadêmico
+
+### Cadastros
+[Cadastro de alunos]
+[Cadastro de disciplinas]
+[Cadastro de turmas]https://github.com/sabrinaUniville/wiki_ERPS/wiki/Cadastro-de-turma
+[Cadastro de professores]
+[Cadastro de responsáveis]
