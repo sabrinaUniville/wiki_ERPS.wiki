@@ -8,14 +8,6 @@ Efetuar cadastro de alunos no sistema
 1. Secretaria
 
 ### PRÉ-CONDIÇÕES
-1. Cadastrar nome
-2. Cadastrar idade
-3. Cadastrar Sexo
-4. Cadastrar nome do responsável
-5. Cadastrar endereço
-6. Cadastrar histórico escolar 
-7. Cadastrar curso
-8. Cadastrar turno
 
 ### FLUXO PRINCIPAL
 1. Usuário acessa a tela de cadastro de alunos
