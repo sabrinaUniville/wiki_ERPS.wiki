@@ -28,4 +28,11 @@ Efetuar cadastro de turmas no sistema
 4. Disciplina
 
 ### REGRAS DE NEGÓCIO
-***(RN1)*** {Regra de negócio 1}
+***(RN1)*** Validar o nome da turma
+- O sistema não deve permitir o cadastro de turma com nomes iguais
+
+***(RN2)*** Validar a duplicidade de curso/ano/disciplina
+- O sistema deve permitir o cadastro de uma única turma por ano para disciplina e curso
+
+***(RN3)*** Validar as matérias de acordo com o ano do curso da turma
+- O sistema deve permitir o cadastro de disciplinas de acordo com o curso e ano deste, com base nas normativas do MEC.
