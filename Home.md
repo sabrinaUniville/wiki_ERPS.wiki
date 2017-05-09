@@ -1,7 +1,7 @@
 ## Sistema acadêmico
 
 ### Cadastros
-Cadastro de alunos
+[Cadastro de alunos](https://github.com/sabrinaUniville/wiki_ERPS/wiki/Cadastro-de-alunos)
 
 Cadastro de disciplinas
 
