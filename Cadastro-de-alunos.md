@@ -29,6 +29,7 @@ Efetuar cadastro de alunos no sistema
 7. Curso
 8. Turno
 
+
 ### REGRAS DE NEGÓCIO
 ***(RN1)*** Validar o nome do aluno
 - O sistema não deve permitir o cadastro de alunos com nomes iguais
@@ -38,3 +39,6 @@ Efetuar cadastro de alunos no sistema
 
 ***(RN3)*** Validar a turma do aluno de acordo com seu histórico escolar
 - O sistema deve permitir o cadastro de alunos em cursos que tenham o requisito de formação na qual correspondem em seu histórico escolar.
+
+***(RN4)*** Cada aluno teve ter pelo menos um responsável
+- Ao cadastrar o aluno deve ter preenchido pelo menos um responsável (de tipo qualquer) para finalizar o cadastro.
