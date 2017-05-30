@@ -17,7 +17,7 @@ Efetuar enturmação de alunos
 4. O usuário vai na opção adicionar aluno
 5. Aparecerá a tela com todos os alunos cadastrados e uma barra de busca podendo informar o nome completo ou cpf do aluno
 6. O usuário após a busca seleciona o aluno e clica no botão salvar
-7. O sistema valida as informações enviadas de acordo com as regras: RN1, RN2, RN3, RN4 e RN5 
+7. O sistema valida as informações enviadas de acordo com as regras: RN1, RN2, RN3, RN4, RN5 e RN6 
 8. Após a enturmação, o usuário pode criar as mensalidades a serem pagas pelo responsável/aluno o ano todo (opcional), ou gera isso mensalmente.
 8. O aluno/responsável informa se deseja imprimir o carnê ou se deseja receber por e-mail.
 
@@ -43,5 +43,8 @@ Efetuar enturmação de alunos
 
 ***(RN5)*** Validação de alunos e pendências financeiras
 - O sistema não deve permitir a enturmação de alunos com pendências financeiras com a instituição
+
+***(RN6)*** Validação de cancelamento
+- O aluno não poderá ser enturmado no mesmo ano letivo na classe na qual ele pediu cancelamento.
 
 
