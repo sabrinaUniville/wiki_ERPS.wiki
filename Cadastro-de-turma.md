@@ -15,7 +15,7 @@ Efetuar cadastro de turmas no sistema
 3. O usuário seleciona a opção incluir nova turma
 4. O sistema exibe a tela de cadastro de turmas com os seguintes campos (nome da turma, turno, curso, ano disciplina, professor regente)
 5. O usuário preenche os campos e confirma a inscrição no botão de salvar
-6. O sistema valida as informações enviadas de acordo com as regras: RN1, RN2, RN3 e RN4
+6. O sistema valida as informações enviadas de acordo com as regras: RN1, RN2 e RN3
 7. O sistema envia a mensagem de sucesso (Turma cadastrada com sucesso) ou fracasso (As informações preenchidas não são válidas, tente novamente)
 
 ### ESTRUTURA DE DADOS
@@ -35,6 +35,3 @@ Efetuar cadastro de turmas no sistema
 
 ***(RN3)*** Validar as matérias de acordo com o ano do curso da turma
 - O sistema deve permitir o cadastro de disciplinas de acordo com o curso e ano deste, com base nas normativas do MEC.
-
-***(RN4)*** Validar a quantidade de alunos cadastrados e a máxima
-- O sistema não deve permitir o cadastro de alunos se a capacidade da sala já for a máxima.
