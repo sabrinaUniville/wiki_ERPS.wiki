@@ -18,6 +18,8 @@ Efetuar enturmação de alunos
 5. Aparecerá a tela com todos os alunos cadastrados e uma barra de busca podendo informar o nome completo ou cpf do aluno
 6. O usuário após a busca seleciona o aluno e clica no botão salvar
 7. O sistema valida as informações enviadas de acordo com as regras: RN1 e RN2 
+8. Após a enturmação, o usuário pode criar as mensalidades a serem pagas pelo responsável/aluno o ano todo (opcional), ou gera isso mensalmente.
+8. O aluno/responsável informa se deseja imprimir o carnê ou se deseja receber por e-mail.
 
 ### ESTRUTURA DE DADOS
 ** Turma **
@@ -25,7 +27,6 @@ Efetuar enturmação de alunos
 2. Ano letivo
 3. Quantidade de alunos cadastrados
 4. Capacidade máxima da classe
-
 
 ### REGRAS DE NEGÓCIO
 ***(RN1)*** Validação entre aluno e turma
