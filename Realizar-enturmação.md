@@ -1,5 +1,5 @@
 ### NOME
-Enturmação de alunos
+Realizar enturmação de alunos
 
 ### DESCRIÇÃO
 Efetuar enturmação de alunos
