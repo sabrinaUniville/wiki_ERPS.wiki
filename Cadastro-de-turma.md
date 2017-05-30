@@ -13,7 +13,7 @@ Efetuar cadastro de turmas no sistema
 1. Usuário acessa a tela de cadastro de turmas
 2. O sistema mostra as turmas cadastradas
 3. O usuário seleciona a opção incluir nova turma
-4. O sistema exibe a tela de cadastro de turmas com os seguintes campos (nome da turma, turno, curso, ano disciplina)
+4. O sistema exibe a tela de cadastro de turmas com os seguintes campos (nome da turma, turno, curso, ano disciplina, professor regente)
 5. O usuário preenche os campos e confirma a inscrição no botão de salvar
 6. O sistema valida as informações enviadas de acordo com as regras: RN1 e RN2
 7. O sistema envia a mensagem de sucesso (Turma cadastrada com sucesso) ou fracasso (As informações preenchidas não são válidas, tente novamente)
@@ -24,6 +24,7 @@ Efetuar cadastro de turmas no sistema
 2. Turno
 3. Curso
 4. Disciplina
+5. Professor regente
 
 ### REGRAS DE NEGÓCIO
 ***(RN1)*** Validar o nome da turma
