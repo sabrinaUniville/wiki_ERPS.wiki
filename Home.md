@@ -11,11 +11,12 @@
 
 [Cadastro de responsáveis](https://github.com/sabrinaUniville/wiki_ERPS/wiki/Cadastro-de-respons%C3%A1veis)
 
-### Enturmação
+### Acadêmico
 [Realizar enturmação](https://github.com/sabrinaUniville/wiki_ERPS/wiki/Realizar-enturma%C3%A7%C3%A3o)
 
 [Cancelar enturmação](https://github.com/sabrinaUniville/wiki_ERPS/wiki/Cancelar-enturma%C3%A7%C3%A3o)
 
+### Financeiro
 
 Continuar
 Os funcionários do departamento financeiro são responsáveis por manter a ficha financeira do aluno (e do seu responsável financeiro). Caso usuários da secretaria não efetuem a inclusão das mensalidades durante o processo de enturmação, os usuários do departamento financeiro podem executar esse processo posteriormente. No final do processo de lançamento de mensalidades, usuário deve escolher se deseja imprimir o carnê do aluno ou se deseja enviá-lo por e-mail.
