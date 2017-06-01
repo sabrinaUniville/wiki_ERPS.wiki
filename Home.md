@@ -14,7 +14,7 @@
 ### Acadêmico
 [Realizar enturmação](https://github.com/sabrinaUniville/wiki_ERPS/wiki/Realizar-enturma%C3%A7%C3%A3o)
 
-[Cancelar enturmação](https://github.com/sabrinaUniville/wiki_ERPS/wiki/Cancelar-enturma%C3%A7%C3%A3o)
+[Transferir aluno](https://github.com/sabrinaUniville/wiki_ERPS/wiki/Transferir-aluno)
 
 ### Financeiro
 
