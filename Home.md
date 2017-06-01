@@ -17,6 +17,7 @@
 [Transferir aluno](https://github.com/sabrinaUniville/wiki_ERPS/wiki/Transferir-aluno)
 
 ### Financeiro
+[Financeiro](https://github.com/sabrinaUniville/wiki_ERPS/wiki/Cria%C3%A7%C3%A3o-de-boletos)
 
 Continuar
 Os funcionários do departamento financeiro são responsáveis por manter a ficha financeira do aluno (e do seu responsável financeiro). Caso usuários da secretaria não efetuem a inclusão das mensalidades durante o processo de enturmação, os usuários do departamento financeiro podem executar esse processo posteriormente. No final do processo de lançamento de mensalidades, usuário deve escolher se deseja imprimir o carnê do aluno ou se deseja enviá-lo por e-mail.
