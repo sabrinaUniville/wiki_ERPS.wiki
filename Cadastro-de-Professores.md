@@ -19,19 +19,19 @@ Secretaria
 7. O sistema envia a mensagem de sucesso (Novo cadastro de professor executado com sucesso) ou fracasso (As informações preenchidas não são válidas, tente novamente)
 
 ### ESTRUTURA DE DADOS
-** TURMA **
-1 Nome completo
-2 CPF
-3 RG
-4 Data de nascimento
-5 Nacionalidade
-6 Escolaridade
-7 Formação extra curricular 
-8 Histórico profissional
-9 Endereço
-10 Telefone
-11 E-mail 
-12 Data de contratação
+** Professores **
+1. Nome completo
+2. CPF
+3. RG
+4. Data de nascimento
+5. Nacionalidade
+6. Escolaridade
+7. Formação extra curricular 
+8. Histórico profissional
+9. Endereço
+10. Telefone
+11. E-mail 
+12. Data de contratação
 
 ### REGRAS DE NEGÓCIO
 ***(RN1)*** Validar o CPF do professor
