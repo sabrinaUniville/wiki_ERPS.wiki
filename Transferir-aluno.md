@@ -8,6 +8,10 @@ Transferir aluno que já foi enturmado
 1. Secretaria
 
 ### PRÉ-CONDIÇÕES
+Cadastrar aluno
+Cadastrar disciplinas
+Cadastrar turmas
+Enturmação
 
 ### FLUXO PRINCIPAL
 1. Usuário acessa a tela de cadastro de turmas
@@ -18,7 +22,7 @@ Transferir aluno que já foi enturmado
 7. Aparecerá a tela com todos os alunos enturmados e uma barra de busca respondendo as entradas referente ao nome completo ou cpf do aluno
 8. O usuário após a busca seleciona o aluno, verifica seus dados e confirma a adição com uma confirmação num modal.
 9. Caso não seja o aluno buscado, o usuário clica num x na barra de busca para limpar e digita novamente a informação de busca.
-10. O sistema valida a adição do aluno na classe de acordo com as regras: RN1 
+10. O sistema valida a adição do aluno na nova classe de acordo com as regras: RN1 
 11. Após a transferência o sistema cancela automaticamente os boletos lançados em aberto não vencidos
 12. Abre uma janela questionando se o usuário deseja criar todos os boletos do ano para o aluno, caso não, informa a opção de poder fazer isso posteriormente. Se aceitar, irá para a tela do financeiro, se não, será retornado para a tela de cadastro de turmas. 
 
@@ -30,5 +34,5 @@ Transferir aluno que já foi enturmado
 4. Professor regente
 
 ### REGRAS DE NEGÓCIO
-***(RN1)*** Validação de cancelamento de enturmação
-- O aluno não poderá cancelar a enturmação em um curso mais de uma vez em um ano letivo.
+***(RN1)*** Validação de duplicata de transferência
+- O aluno não poderá ter aberto mais de um processo de transferência por vez.
