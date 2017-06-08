@@ -10,7 +10,7 @@ Secretaria
 ### PRÉ-CONDIÇÕES
 
 ### FLUXO PRINCIPAL
-1. Usuário acessa a tela de cadastro de turmas após a validação de suas informações no sistema previamente cadastrados
+1. Usuário acessa a tela de cadastro de professores após a validação de suas informações no sistema previamente cadastrados
 2. O sistema mostra os professores cadastrados
 3. O usuário seleciona a opção incluir professor
 4. O sistema exibe a tela de cadastro de professor com os seguintes campos (nome completo, CPF, RG data de nascimento, nacionalidade, escolaridade, formação extra curricular, histórico profissional, endereço, telefone, e-mail e data de contratação.
