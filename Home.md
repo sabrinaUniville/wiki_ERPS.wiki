@@ -18,6 +18,8 @@
 
 [Agendar avaliações](https://github.com/sabrinaUniville/wiki_ERPS/wiki/Agendar-Avalia%C3%A7%C3%B5es)
 
+[Consultar avaliações](https://github.com/sabrinaUniville/wiki_ERPS/wiki/Consultar-avalia%C3%A7%C3%A3o-agendada)
+
 ### Financeiro
 [Financeiro](https://github.com/sabrinaUniville/wiki_ERPS/wiki/Cria%C3%A7%C3%A3o-de-boletos)
 
