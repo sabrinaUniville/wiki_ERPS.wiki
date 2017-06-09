@@ -14,7 +14,7 @@ Cadastrar turmas
 Enturmação
 
 ### FLUXO PRINCIPAL
-1. Usuário acessa a tela de cadastro de turmas após a validação de suas informações no sistema previamente cadastrados conforme RN1
+1. Usuário acessa a tela de cadastro de turmas após a validação de suas informações no sistema previamente cadastrados conforme RN2
 2. O sistema mostra as turmas disponíveis para o ano letivo
 3. O usuário seleciona a nova turma na qual o aluno será transferido
 5. O sistema mostra as informações referente a nova turma (código da classe, quantidade máxima de alunos, quantidade de alunos enturmados e professor regente)
