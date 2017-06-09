@@ -10,12 +10,12 @@ Efetuar cadastro de alunos no sistema
 ### PRÉ-CONDIÇÕES
 
 ### FLUXO PRINCIPAL
-1. Usuário acessa a tela de cadastro de alunos após a validação de suas informações no sistema previamente cadastrados
+1. Usuário acessa a tela de cadastro de alunos após a validação de suas informações no sistema previamente cadastrados conforme RN1
 2. O sistema mostra os alunos cadastrados
 3. O usuário seleciona a opção incluir aluno
 4. O sistema exibe a tela de cadastro de alunos com os seguintes campos (nome, idade, sexo, nome do responsável, endereço, histórico escolar, curso e turno)
 5. O usuário preenche os campos e confirma a inscrição no botão de salvar
-6. O sistema valida as informações enviadas de acordo com as regras: RN1, RN2, RN3, RN4 e RN5
+6. O sistema valida as informações enviadas de acordo com as regras: RN2, RN3, RN4 e RN5
 7. O sistema envia a mensagem de sucesso (Aluno cadastrado com sucesso) ou fracasso (As informações preenchidas não são válidas, tente novamente)
 
 ### ESTRUTURA DE DADOS
