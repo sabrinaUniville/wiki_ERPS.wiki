@@ -10,12 +10,12 @@ Secretaria
 ### PRÉ-CONDIÇÕES
 
 ### FLUXO PRINCIPAL
-1. Usuário acessa a tela de cadastro de professores após a validação de suas informações no sistema previamente cadastrados conforme RN1
+1. Usuário acessa a tela de cadastro de professores após a validação de suas informações no sistema previamente cadastrados conforme RN4
 2. O sistema mostra os professores cadastrados
 3. O usuário seleciona a opção incluir professor
 4. O sistema exibe a tela de cadastro de professor com os seguintes campos (nome completo, CPF, RG data de nascimento, nacionalidade, escolaridade, formação extra curricular, histórico profissional, endereço, telefone, e-mail e data de contratação.
 5. O usuário preenche os campos e confirma a inscrição no botão de salvar
-6. O sistema valida as informações enviadas de acordo com as regras: RN2, RN3 e RN4
+6. O sistema valida as informações enviadas de acordo com as regras: RN1, RN2 e RN3
 7. O sistema envia a mensagem de sucesso (Novo cadastro de professor executado com sucesso) ou fracasso (As informações preenchidas não são válidas, tente novamente)
 
 ### ESTRUTURA DE DADOS
