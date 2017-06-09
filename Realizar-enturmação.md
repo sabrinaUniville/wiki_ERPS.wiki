@@ -10,14 +10,14 @@ Efetuar enturmação de alunos
 ### PRÉ-CONDIÇÕES
 
 ### FLUXO PRINCIPAL
-1. Usuário acessa a tela de cadastro de turmas após a validação de suas informações no sistema previamente cadastrados
+1. Usuário acessa a tela de cadastro de turmas após a validação de suas informações no sistema previamente cadastrados conforme RN1
 2. O sistema mostra as turmas disponíveis para o ano letivo
 3. O usuário seleciona a turma 
 4. O sistema mostra as informações referente a turma (classe, ano letivo, quantidade de alunos cadastrados, capacidade máxima da classe e professor regente)
 4. O usuário vai na opção adicionar aluno
 5. Aparecerá a tela com todos os alunos cadastrados e uma barra de busca podendo informar o nome completo ou cpf do aluno
 6. O usuário após a busca seleciona o aluno e clica no botão salvar
-7. O sistema valida as informações enviadas de acordo com as regras: RN1, RN2, RN3, RN4, RN5, RN6 e RN7 
+7. O sistema valida as informações enviadas de acordo com as regras: RN2, RN3, RN4, RN5, RN6 e RN7 
 8. Após a enturmação, o usuário pode criar as mensalidades a serem pagas pelo responsável/aluno o ano todo (opcional), ou gera isso mensalmente.
 8. O aluno/responsável informa se deseja imprimir o carnê ou se deseja receber por e-mail.
 
