@@ -15,12 +15,12 @@ Cadastro de alunos
 Cadastro de professores
 
 ### FLUXO PRINCIPAL
-1. Usuário acessa a tela de avaliações após a validação de suas informações no sistema previamente cadastrados
+1. Usuário acessa a tela de avaliações após a validação de suas informações no sistema previamente cadastrados conforme RN1
 2. O sistema mostra 2 abas, avaliações feitas e avaliações agendadas
 3. O usuário seleciona a opção criar nova avaliação
 4. O sistema exibe os campos do agendamento de avaliações para serem preenchidos: nome da avaliação, data e hora de lançamento (preenchido automaticamente), data e hora da avaliação, peso da nota, turma, tempo de início e fim da avaliação e questões da avaliação.
 5. O usuário preenche os campos e confirma a criação da nova avaliação.
-6. O sistema valida as informações enviadas de acordo com as regras: RN1, RN2, RN3, RN4, RN5, RN6 e RN7.
+6. O sistema valida as informações enviadas de acordo com as regras: RN2, RN3, RN4, RN5, RN6 e RN7.
 7. O sistema envia a mensagem de sucesso (avaliação cadastrada com sucesso) ou fracasso (As informações preenchidas não são válidas, tente novamente)
 
 ### ESTRUTURA DE DADOS
