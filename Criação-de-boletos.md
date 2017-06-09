@@ -14,7 +14,7 @@ Cadastro de turma
 Cadastro de aluno
 
 ### FLUXO PRINCIPAL
-1. Usuário acessa a tela de controle financeiro após a validação de suas informações no sistema previamente cadastrados
+1. Usuário acessa a tela de controle financeiro após a validação de suas informações no sistema previamente cadastrados conforme RN4
 2. O sistema mostra 3 abas, uma de boletos em aberto, boletos baixados e boletos vencidos
 3. O usuário seleciona a opção de lançar boleto
 4. O exibe os campos para ser preenchidos: nome do responsável/aluno, valor, abatimentos, data de vencimento, a data de criação será colocada automaticamente, caso o aluno seja bolsista, deverá ser preenchido o valor da bolsa em abatimentos. O ultimo campo referente ao financeiro seria observações, no qual tem escrita livre limitada em 300 caracteres sem ter elementos especiais. Há também um campo no qual informa se quer enviar por e-mail para o responsável, se sim, deverá ser preenchido o campo de e-mail do responsável/aluno, que receberá como anexo o boleto a um corpo de e-mail.
