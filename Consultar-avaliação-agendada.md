@@ -16,7 +16,7 @@ Cadastro de alunos
 Cadastro de professores
 
 ### FLUXO PRINCIPAL
-1. O professor acessa a tela de avaliações após a validação de suas informações no sistema previamente cadastrados
+1. O professor acessa a tela de avaliações após a validação de suas informações no sistema previamente cadastrados conforme RN3
 2. O sistema mostra 2 abas, avaliações feitas e avaliações agendadas
 3. O usuário seleciona um filtro para ultimas 10 avaliações, próximas 10 avaliações, verificar avaliações dentre 2 datas ou busca pelo nome da avaliação. O filtro deverá obedecer a regra de negócio RN1.
 4. O sistema faz a busca e retorna os resultados, para ver maiores informações o professor pode clicar no nome da avaliação.
